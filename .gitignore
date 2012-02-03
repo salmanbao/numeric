@@ -39,3 +39,5 @@ ehthumbs.db
 Icon
 Thumbs.db
 .settings
+config.bat
+node_modules
